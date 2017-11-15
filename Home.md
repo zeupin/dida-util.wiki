@@ -5,6 +5,18 @@
 ## ArrayPlus 类
 和数组相关的一些增强功能。因为 PHP 不准把类名命名为 Array，所以只能把类名叫 ArrayPlus。
 
+### assocBy()   --把一个给出的二维数组，按照指定的键值重建关联。
+
+```php
+public static function assocBy(array &$array, $keyN)
+```
+
+### groupBy()   --把一个给出的二维数组，按照指定的键值做分组处理。
+
+```php
+public static function groupBy(array &$array, $keyN)
+```
+
 ## FileSystem 类
 和文件系统相关的一些增强功能。
 
@@ -35,8 +47,8 @@ public static function matchPrefix($str, $prefixes)
 ```
 
 参数 $prefixes 可以是：
-* 字符串。
-* 字符串数组。
+* 一个字符串。
+* 一个字符串数组。
 
 **返回值**   boolean。
 
@@ -47,7 +59,7 @@ public static function matchSuffix($str, $suffixes)
 ```
 
 参数 $suffixes 可以是：
-* 字符串。
-* 字符串数组。
+* 一个字符串。
+* 一个字符串数组。
 
 **返回值**   boolean。
